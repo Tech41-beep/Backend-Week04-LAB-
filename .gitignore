@@ -1,0 +1,45 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+pids
+*.pid
+*.seed
+
+# Build / coverage
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Environment
+.env
+.env.local
+.env.*.local
+config.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# npm pack
+*.tgz
+
+# Misc
+*.swp
+*.swo
+
+# Windows
+ehthumbs.db
+**/Thumbs.db
